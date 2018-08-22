@@ -1,0 +1,1 @@
+Before you can configure .conf file, you need to generate some keys. This can be done by running a tool called GenNodeKeyId under /path-to-code/Ulord-Sidechain/uscj-core/src/main/java/co/usc/GenNodeKeyId. This will generate a random key something similar to this.
