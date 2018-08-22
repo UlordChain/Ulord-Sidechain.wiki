@@ -7,28 +7,26 @@ Before you can create and interact with the smart contract on Ulord-Sidechain, y
 <th>Details</th>
 </tr>
 <tr>
-<td>
-
-[EDITOR/COMPILER](https://solidity.readthedocs.io/en/develop/#available-solidity-integrations)</td>
-<td>
-
-Download one from the link.</td>
+<td><strong>
+<a href="https://solidity.readthedocs.io/en/develop/#available-solidity-integrations" rel="nofollow">EDITOR/COMPILER</a></strong>
+</td>
+<td>Download one from the link.</td>
 </tr>
 <tr>
 <td>
-
-[TRUFFLE](https://github.com/trufflesuite/truffle)<b>*</b></td>
-<td>
-
-Development framework for writing, testing and deploying smart contracts.</td>
+<strong>
+<a href="https://github.com/trufflesuite/truffle" rel="nofollow">TRUFFLE</a>
+</strong><b>*</b>
+</td>
+<td>Development framework for writing, testing and deploying smart contracts.</td>
 </tr>
 <tr>
 <td>
-
-[REMIX](https://remix.ethereum.org/)</td>
-<td>
-
-Online Solidity compiler. Just open the link in a browser.</td>
+<strong>
+<a href="https://remix.ethereum.org/" rel="nofollow">REMIX</a>
+</strong>
+</td>
+<td>Online Solidity compiler. Just open the link in a browser.</td>
 </tr>
 </table>
 
