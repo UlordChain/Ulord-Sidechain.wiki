@@ -1,6 +1,10 @@
 ## Hello World!!!
 Before following the steps bellow, make sure to have truffle installed globally.
 
+```
+npm install -g truffle
+```
+
 ## Creating a project
 Open terminal and follow the steps bellow to create a new project named HelloWorld.
 ```
