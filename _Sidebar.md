@@ -13,3 +13,4 @@
 
 **Tools/Utilities**
 * [Convert UT to SUT and vice-versa](https://github.com/UlordChain/Ulord-Sidechain/wiki/Convert-UT-to-SUT-and-vice-versa)
+* [Get some testnet coins(SUT)](https://github.com/UlordChain/Ulord-Sidechain/wiki/Get-some-testnet-coins(SUT))
