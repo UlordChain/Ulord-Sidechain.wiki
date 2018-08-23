@@ -1,8 +1,8 @@
 This article describes all the fields available in the configuration file. A sample configuration file can be found [here](https://github.com/UlordChain/Ulord-Sidechain/blob/master/uscj-core/src/main/resources/config/usc-sample.conf).
 
 ## Index
-* peer 
-* database
+* [peer](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#peer)
+* [database](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file/_edit#database)
 * vm
 * sync
 * rpc
