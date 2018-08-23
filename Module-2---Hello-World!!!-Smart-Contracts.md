@@ -87,3 +87,4 @@ truffle migrate --reset
 If migrate is successful, message similar to following will be displayed:-
 ![Migrate Contract](https://user-images.githubusercontent.com/8880395/44503502-48834580-a6c9-11e8-91d7-4bd3087aace3.png)
 
+Smart contract is deployed and is ready to be used on the blockchain.
