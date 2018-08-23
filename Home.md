@@ -6,6 +6,7 @@ Ulord-Sidechain a.k.a USC is a secondary chain for Ulord implemented in java. US
 ### Please follow the links below to get started with USC
 * [Compile and run USC node ](https://github.com/UlordChain/Ulord-Sidechain/wiki/Compile-and-run-USC-node)
 * [Convert UT to SUT and vice-versa](https://github.com/UlordChain/Ulord-Sidechain/wiki/Convert-UT-to-SUT-and-vice-versa)
+* [Get some testnet coins(SUT)](https://github.com/UlordChain/Ulord-Sidechain/wiki/Get-some-testnet-coins(SUT))
 
 
 ***
