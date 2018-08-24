@@ -10,3 +10,5 @@ A DApp can have frontend code and user interfaces written in any language (just 
 > DApp = frontend + contracts
 
 One example is to use this design for a decentralized Twitter that’s resistant to censorship. Once you publish a message to the blockchain, it can’t be erased, not even by the company that created the microblogging system.
+
+[next module](https://github.com/UlordChain/Ulord-Sidechain/wiki/Module-2---Hello-World!!!-Smart-Contracts)
