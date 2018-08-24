@@ -37,3 +37,5 @@ On truffle console run the following code to call helloWorld function
 ```
 HelloWorld.deployed().then(function(d){return d.helloWorld.call();});
 ```
+
+[previous module](https://github.com/UlordChain/Ulord-Sidechain/wiki/Module-2---Hello-World!!!-Smart-Contracts) | [next module](https://github.com/UlordChain/Ulord-Sidechain/wiki/Module-4---Adding-functionality)
