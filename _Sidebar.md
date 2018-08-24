@@ -10,6 +10,7 @@
 
 
 ### Mining
+[Local network mining](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-local-network-mining)
 
 ### Smart Contracts
 * [Developing Smart Contract on Ulord-Sidechain](https://github.com/UlordChain/Ulord-Sidechain/wiki/Developing-Smart-Contract-on-Ulord-Sidechain)
