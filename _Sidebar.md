@@ -1,12 +1,15 @@
-[**USC Wiki Home**](https://github.com/UlordChain/Ulord-Sidechain/wiki)
+### [USC Wiki Home](https://github.com/UlordChain/Ulord-Sidechain/wiki)
 
-**USC Node**
+### USC Node**
 
 * [Compile and run USC node](https://github.com/UlordChain/Ulord-Sidechain/wiki/Compile-and-run-USC-node)
 
-**Configure USC node**
+### Configure USC node
 
-**Mining**
+[USC node Config file](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file)
+
+
+### Mining
 
 **Smart Contracts**
 * [Developing Smart Contract on Ulord-Sidechain](https://github.com/UlordChain/Ulord-Sidechain/wiki/Developing-Smart-Contract-on-Ulord-Sidechain)
