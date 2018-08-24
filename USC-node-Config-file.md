@@ -2,23 +2,23 @@ This article describes all the fields available in the configuration file. A sam
 
 ## Index
 * [peer](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#peer)
-* [database](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file/_edit#database)
-* vm
-* sync
-* rpc
-* wallet
-* scoring
-* miner
-* blockchain.config.name
-* bind_address
-* public.ip
-* genesis
-* transaction.outdated
-* play.vm
-* hello.phrase
-* details.inmemory.storage.limit
-* solc.path
-* prune
+* [database](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#database)
+* [vm](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#vm)
+* [sync](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#sync)
+* [rpc](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#rpc)
+* [wallet](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#wallet)
+* [scoring](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#scoring)
+* [miner](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#miner)
+* [blockchain.config.name](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#blockchainconfigname)
+* [bind_address](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#bind_address)
+* [public.ip](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#publicip)
+* [genesis](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#genesis)
+* [transaction.outdated](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#transactionoutdated)
+* [play.vm](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#playvm)
+* [hello.phrase](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#hellophrase)
+* [details.inmemory.storage.limit](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#detailsinmemorystoragelimit)
+* [solc.path](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#solcpath)
+* [prune](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#prune)
 
 ## peer
 * `peer.discovery.enabled = [true/false]` enables the possibility of being discovered by new peers.
