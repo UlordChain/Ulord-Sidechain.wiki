@@ -6,7 +6,7 @@
 
 ### Configure USC node
 
-[USC node Config file](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file)
+* [USC node Config file](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file)
 
 
 ### Mining
