@@ -1,5 +1,7 @@
 This article describes all the fields available in the configuration file. A sample configuration file can be found [here](https://github.com/UlordChain/Ulord-Sidechain/blob/master/uscj-core/src/main/resources/config/usc-sample.conf).
 
+By default USC uses default config files. However, you can create your config file and replace the default config file follow the steps [here](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-from-command-line) to start USC with your config file
+
 ## Index
 * [peer](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#peer)
 * [database](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-node-Config-file#database)
@@ -198,13 +200,135 @@ scoring {
 }
 ```
 ## miner
+
+If you want to convert your node into a mining node, you have to add the following methods to your config file.
+
+### Enable RPC mining methods
+Add 'mnr' module inside rpc.modules section:
+
+```
+modules = [
+        {
+            name: "mnr",
+            version: "1.0",
+            enabled: "true"
+         },
+         #Other enabled modules
+         ...
+    ]
+```
+
+### Add the miner section
+> Current Testnet minGasPrice value = 0 Current MainNet minGasPrice value = 183000000
+
+```
+# miner options
+miner {
+    server.enabled = true
+    client.enabled = false
+    minGasPrice = 183000000
+
+    # this is a hex-encoded, 20-bytes length address where the miner gets the reward
+    reward.address = <ENCODED_ADDRESS>
+}
+```
+* Your <ENCODED_ADDRESS> should be a 20-bytes value, for example:
+
+```
+reward.address = "83e5356c8Bb19109f5dg19900EC6c130049F8034"
+```
+
+**Miner with coinbase secret (alternative to setting a reward address)**
+
+> :exclamation: This is not recommended to be used in MainNet.
+
+This configuration is usually used for testing, along with a local wallet hosted in the node.
+
+```
+# miner options
+miner {
+    server.enabled = true
+    client.enabled = false
+    minGasPrice = 183000000
+
+    # this is a secret passphrase that is used to derive the address where the miner gets the reward.
+    # please note this is stored in a local wallet and not recommended for production.
+    coinbase.secret = <COINBASE_SECRET>
+}
+```
+
+_Set `client.enabled = false` if you want to do merged mining and `client.enabled = true` if you want to do local mining_
+
 ## blockchain.config.name
+It is a string that describe the name of the configuration. We use:
+
+| Network | blockchain.config.name |
+| --- | --- |
+| Regtest | regtest |
+| TestNet | testnet |
+| MainNet | main |
+
 ## bind_address
+It's the network interface with _wire protocol_ and _peer discovery_.
+
+It is the last resort for public IP when it cannot be obtained by other ways.
+
 ## public.ip
+It is the node's public IP. If it's not configured, default is the IPv4 returned by `http://checkip.amazonaws.com`.
 ## genesis
+It is the path to the genesis file (in _resources/genesis_). The folder resources/genesis contains several versions of genesis configuration according to the network the peer will run on.
+
+| Network	genesis |
+| --- | --- |
+| Regtest | usc-dev.json |
+| TestNet | ulord-testnet.json |
+| MainNet | usc-mainnet.json |
+
 ## transaction.outdated
+It defines when a transaction is outdated:
+
+* `transaction.outdated.threshold = int` is the number of blocks that should pass before pending transaction is removed. Suggested value: `10`.
+* `transaction.outdated.timeout = int` is the number of seconds that should pass before pending transaction is removed. Suggested value: `400`.
+
 ## play.vm
+It is a boolean that invokes vm program on message received, if the vm is not invoked the balance transfer occurs anyway. Suggested value: `true`.
+
+
 ## hello.phrase
+A string that will be included in the hello message of the peer.
+
 ## details.inmemory.storage.limit
+Specifies when exactly to switch managing storage of the account on autonomous db. Suggested value: `1`. If the inmemory storage of the contract exceded the limit, just deltas are saved.
+
 ## solc.path
+It is the path to the [Solidity](https://solidity.readthedocs.io/en/v0.4.24/) compiler. It's set because you may want to use the node to compile your smart contracts. If you don't have Solidity installed, you can use `/bin/false` as value.
+
 ## prune
+
+The prune service is a process that runs over the node storage to lighten the space it needs to be synchronized. This process removes useless data over a determined amount of blocks processed.
+
+To enable prune service in your node you can override your configuration with the recommended parameters:
+```
+prune {
+    # prune service could be enabled or not
+    # values: [true/false]
+    # default: false
+    enabled = true
+
+    # Number of blocks to process
+    blocks {
+        # Number of blocks to copy in each prune run
+        # default: 5000
+        toCopy = 5000
+
+        # Number of blocks to wait to run prune again
+        # default: 10000
+        toWait = 10000
+
+        # Number of blocks to suspend blockchain process
+        # in order to avoid forks
+        # default: 100
+        toAvoidForks = 100
+    }
+}
+```
