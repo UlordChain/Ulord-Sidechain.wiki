@@ -45,3 +45,5 @@ To set new message call setHelloMsg function:-
 ```
 HelloWorld.deployed().then(function(d){return d.setHelloMsg("Hello!!!");});
 ```
+
+[previous module](https://github.com/UlordChain/Ulord-Sidechain/wiki/Module-3---Deploy-Smart-Contract-on-Ulord-Sidechain)
