@@ -11,6 +11,8 @@
 
 ### Mining
 * [Local network mining](https://github.com/UlordChain/Ulord-Sidechain/wiki/USC-local-network-mining)
+* [Merged Mining JSON RPC API](https://github.com/UlordChain/Ulord-Sidechain/wiki/Merged-Mining-JSON-RPC-API)
+
 
 ### Smart Contracts
 * [Developing Smart Contract on Ulord-Sidechain](https://github.com/UlordChain/Ulord-Sidechain/wiki/Developing-Smart-Contract-on-Ulord-Sidechain)
