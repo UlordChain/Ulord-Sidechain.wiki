@@ -16,9 +16,9 @@ Once your address has been whitelisted you can now follow the steps below to per
 
 <h3>
 
-```diff
--!IMPORTANT the minimum amount to transfer is 0.01 UT for both Testnet and Mainnet!-
-```
+
+> :exclamation:IMPORTANT the minimum amount of transfer is 0.01 UT for both Testnet and Mainnet
+
 
 </h3>
 
@@ -39,9 +39,9 @@ $ curl -X POST -H "Content-type:application/json" -d '{"jsonrpc":"2.0", "id":1, 
 
 <h3>
 
-```diff
--!IMPORTANT the minimum amount to send is 0.005 sUT for Testnet and 0.008 sUT for Mainnet-!
-```
+
+> :exclamation:IMPORTANT the minimum amount to send is 0.005 sUT for Testnet and 0.008 sUT for Mainnet
+
 
 </h3>
 
@@ -65,5 +65,5 @@ Transfer your desired amount
 $ curl -X POST --data '{"method":"eth_sendTransaction", "params":[{"from": "<USCAddress>", "to": "0x0000000000000000000000000000000001000006", "gasPrice": 183000000, "gas": 100000, "value": <valueToReleaseInWeis>}], "jsonrpc":"2.0", "id":1}' http://<USCNode>:<USCNodePort>
 ```
 
-Wait 4000 USC confirmations for Mainnet and then wait at least 5 more minutes for your funds to arrive to your Ulord address.
+Wait for 4000 USC confirmations for Mainnet and then wait at least 5 more minutes for your funds to arrive to your Ulord address.
 
