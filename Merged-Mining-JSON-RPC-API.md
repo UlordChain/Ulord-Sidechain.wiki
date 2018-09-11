@@ -149,9 +149,9 @@ Used for submitting a solution to USC node. This method sends only some informat
 
 #### Parameters
 * `blockHashHex`: `DATA`, 32 Bytes - Hash of the Ulord block used for merged mining.
-* `blockHeaderHex:` - `DATA`, 80 Bytes - Ulord block header used for merged mining.
+* `blockHeaderHex:` - `DATA`, 140 Bytes - Ulord block header used for merged mining.
 * `coinbaseHex`: `DATA` - Ulord coinbase transaction that belongs to the block used for merged mining.
-* `merkleHashesHex`: `DATA` - Collection of merkle hashes from the Ulord block used for merged mining. Hashes should be from the merkle branch to which the coinbase belongs. Said collection must be formatted into a space separated string (e.g. "coinbaseTxHash hash1 hash2 ..."). The coinbase's hash must be present in the collection in the first position.
+* `merkleHashesHex`: `DATA` - Collection of merkle hashes from the Ulord block used for merged mining. Hashes should be from partial merkle tree including coinbase in the first index. Said collection must be formatted into a space separated string (e.g. "coinbaseTxHash hash1 hash2 ..."). The coinbase's hash must be present in the collection in the first position.
 * `blockTxnCountHex`: `QUANTITY` - Length of merkle hashes collection represented as an hexadecimal string.
 
 #### Returns
