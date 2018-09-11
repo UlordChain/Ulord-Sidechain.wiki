@@ -3,8 +3,8 @@ In order to do merged mining, pools can use these methods:
 ## JSON RPC Methods
 
 * [mnr_getWork](https://github.com/UlordChain/Ulord-Sidechain/wiki/Merged-Mining-JSON-RPC-API#mnr_getwork)
-* [mnr_submitBitcoinBlock](https://github.com/UlordChain/Ulord-Sidechain/wiki/Merged-Mining-JSON-RPC-API#mnr_submitBitcoinblock)
-* [mnr_submitBitcoinBlockTransactions](https://github.com/UlordChain/Ulord-Sidechain/wiki/Merged-Mining-JSON-RPC-API#mnr_submitBitcoinblocktransactions)
+* [mnr_submitBitcoinBlock](https://github.com/UlordChain/Ulord-Sidechain/wiki/Merged-Mining-JSON-RPC-API#mnr_submitbitcoinblock)
+* [mnr_submitBitcoinBlockTransactions](https://github.com/UlordChain/Ulord-Sidechain/wiki/Merged-Mining-JSON-RPC-API#mnr_submitbitcoinblocktransactions)
 * [mnr_submitBitcoinBlockPartialMerkle](https://github.com/UlordChain/Ulord-Sidechain/wiki/Merged-Mining-JSON-RPC-API#mnr_submitbitcoinblockpartialmerkle)
 
 ## JSON RPC API Reference
