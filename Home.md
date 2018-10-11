@@ -11,4 +11,4 @@ Ulord-Sidechain a.k.a USC is a secondary chain for Ulord implemented in java. US
 
 ***
 **Important links**
-* USC Testnet explorer, faucet, key converter, and wallet can be found [here](http://testnet.usc.ulord.one)
+* USC Testnet explorer, faucet, key converter, and wallet can be found [here](http://testnet.usc.ulord.one:8088)
