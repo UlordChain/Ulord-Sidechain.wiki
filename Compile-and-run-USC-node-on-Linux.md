@@ -19,6 +19,9 @@ the command in your terminal. This will create a `libCryptoHello.so` in `/usr/li
 
 Before you can launch IntelliJ IDEA, there is an important step. In your terminal move to `/Ulord-Sidechain` folder and run the command
 
+OR run the following command
+
+
 `$    ./configure.sh`
 
 This will download the external dependency (eg. ulordj-thin).
