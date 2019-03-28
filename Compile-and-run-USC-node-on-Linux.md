@@ -28,7 +28,7 @@ This will download the external dependency (eg. ulordj-thin).
  
 
 ## Compiling and running the node
-Now, clone [Ulord-Sidechain](https://github.com/UlordChain/Ulord-Sidechain) and launch IntelliJ IDEA. After launching the IDE, you should have a window similar to this.
+Now, clone [Ulord-Sidechain(Older version)](https://github.com/UlordChain/Ulord-Sidechain) or [USC-2(New Version)](https://github.com/UlordChain/ulord-sidechain-2) if you want to run the next generation of Ulord-Sidechain, and launch IntelliJ IDEA. After launching the IDE, you should have a window similar to this.
 
 ![](https://user-images.githubusercontent.com/15224865/44448476-f507ed80-a61d-11e8-880c-3885c2d5a23e.png)
 
