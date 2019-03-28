@@ -27,20 +27,20 @@ By default USC uses default config files. However, you can create your config fi
 * `peer.discovery.ip.list = ["<ip address>", <ip address>]` a list of peers to discover.
 Peers must have their `discovery.enabled` option set to `true`. 
 
-| Network | Ip Address |
-| --- | --- |
-| TestNet | testnet.usc.ulord.one:58858 |
-| MainNet | |
+| Network | Ip Address USC | Ip Address USC-2 |
+| --- | --- | --- |
+| TestNet | testnet.usc.ulord.one:58858 | 114.67.37.198:12389, 114.67.37.198:12389
+| MainNet | | |
 
 * `peer.active = []` (can be empty), this field is used to connect to specific nodes.
 * `peer.trusted = []` (can be empty), a list of peers whose incoming connections are always accepted from.
 * `peer.port` the port used by the peer to listen to incoming connections. Default port for USC network:
 
-| Network | `peer.port` |
-| --- | --- |
-| RegTest | 30305 |
-| TestNet | 58585 |
-| MainNet | 5858 |
+| Network | `peer.port USC` | `peer.port USC-2` |
+| --- | --- | --- |
+| RegTest | 30305 | 60300 |
+| TestNet | 58585 | 60200 |
+| MainNet | 5858 |  60100 |
 
 * `peer.connection.timeout = number (seconds)` defines in seconds the timeout for trying to connect to a peer. Suggested value: `2`
 
@@ -49,11 +49,11 @@ peer.privateKey = hash a securely generated private key unique for your node tha
 peer.networkId = int is the number of the network to connect to. It's important to maintain these numbers. It identifies the network you are going to connect to. For a regtest private network, you should use always the same (not necessary 34567). USC networks Ids:
 
 
-| Network | `peer.networkId` |
-| --- | --- |
-| Regtest | 34567 |
-| TestNet | 779 |
-| MainNet | 775 |
+| Network | `peer.networkId USC` |  `peer.networkId USC-2` |
+| --- | --- | --- |
+| Regtest | 34567 | 3456789 |
+| TestNet | 779 | 955 |
+| MainNet | 775 | 855 |
 
 
 * `peer.maxActivePeers` = int is the max number of active peers that your node will maintain. Suggested value: 30.
